@@ -5,5 +5,6 @@ Library developped to do DevOps proccess using jenkis. The Library was initialy 
 ## Requirements
 
 [PbUnit](https://sourceforge.net/projects/pbunit/)
+PowerBuilder 11.5
 
 
